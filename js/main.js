@@ -10,18 +10,18 @@ menuIcon.onclick = () => {
 
 /*------------------*/
 
-let section =document.querySelector('section');
+let section = document.querySelector('section');
 let navLink = document.querySelector('header nav a');
 
-window.onscroll = ()=> {
+window.onscroll = () => {
     sections.forEach(sec => {
         let top = window.scrollY;
         let offsite = sec.offsiteTop - 150;
         let height = sec.offsiteHeight;
-        let id =sec.getAttribute('id');
+        let id = sec.getAttribute('id');
 
-        if(top >= offsite && top < offsite + height) {
-            navLinks.forEach.apply(links=>{
+        if (top >= offsite && top < offsite + height) {
+            navLinks.forEach.apply(links => {
                 links.classList.remove('active');
                 document.querySelectorAll('header nav (href*=' + id + ')').classList.add('active');
             })
@@ -38,14 +38,14 @@ window.onscroll = ()=> {
 
 // -------------------------scroll--------------------------------------------
 ScrollReveal({
-    distance:'90px',
+    distance: '90px',
     duration: 2000,
     delay: 200,
 });
-ScrollReveal().reveal('.home-content, .heading',{ origin: 'top' });
-ScrollReveal().reveal('.home-img, .services-container, .portfolio-box, .contact form',{ origin: 'buttom' });
-ScrollReveal().reveal('.home-contact h1, .about-img',{ origin: 'left' });
-ScrollReveal().reveal('.home-contact p, .about-content',{ origin: 'right' });
+ScrollReveal().reveal('.home-content, .heading', { origin: 'top' });
+ScrollReveal().reveal('.home-img, .services-container, .portfolio-box, .contact form', { origin: 'buttom' });
+ScrollReveal().reveal('.home-contact h1, .about-img', { origin: 'left' });
+ScrollReveal().reveal('.home-contact p, .about-content', { origin: 'right' });
 
 /*================typed js=====================*/
 const typed = new Typed('.multiple-text',
@@ -57,3 +57,6 @@ const typed = new Typed('.multiple-text',
         loop: true,
     }
 )
+
+
+  
